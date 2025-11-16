@@ -12,12 +12,18 @@ const App = () => {
   return (
     <>
       <Header />
+      <div className="section-divider"></div>
       <About />
+      <div className="section-divider"></div>
       <Experience />
+      <div className="section-divider"></div>
       {/* <Service/> */}
       <Portfolio/>
+      <div className="section-divider"></div>
       <Navbar />
+
       <Contact />
+      <div className="section-divider"></div>
       <Footer/>
     </>
   );
